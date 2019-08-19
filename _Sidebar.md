@@ -3,4 +3,4 @@
 * [Git 커밋 규칙](https://github.com/woowahan-ioi/miniprojects-2019/wiki/IOI-Git-커밋-메시지-스타일-가이드)
 
 ## 회의록
-* [2018.08.12 회의록](https://github.com/woowahan-ioi/miniprojects-2019/wiki/2019.08.12-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2019.08.12 회의록](https://github.com/woowahan-ioi/miniprojects-2019/wiki/2019.08.12-%ED%9A%8C%EC%9D%98%EB%A1%9D)
