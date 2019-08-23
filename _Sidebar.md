@@ -8,3 +8,4 @@
 
 ## 회고
 * [1주차 회고](https://github.com/woowahan-ioi/miniprojects-2019/wiki/2019.08.19-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+* [2주차 회고](https://github.com/woowahan-ioi/miniprojects-2019/wiki/2019.08.23-2주차-회고)
