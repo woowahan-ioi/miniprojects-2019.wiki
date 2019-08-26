@@ -5,6 +5,7 @@
 ## 회의록
 * [1주차 회의록](https://github.com/woowahan-ioi/miniprojects-2019/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [2주차 회의록](https://github.com/woowahan-ioi/miniprojects-2019/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [3주차 회의록](https://github.com/woowahan-ioi/miniprojects-2019/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 회고
 * [1주차 회고](https://github.com/woowahan-ioi/miniprojects-2019/wiki/2019.08.19-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
